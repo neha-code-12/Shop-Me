@@ -1,10 +1,4 @@
-
-
-const SignIn=()=>{
-    return(
-        <>SignIn
-        </>
-
-    )
-}
-export default SignIn
+const SignIn = () => {
+  return <>SignIn</>;
+};
+export default SignIn;

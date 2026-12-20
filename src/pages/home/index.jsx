@@ -1,4 +1,4 @@
-const home = () => {
+const Home = () => {
   return <>home</>;
 };
-export default home;
+export default Home;
